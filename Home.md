@@ -43,7 +43,7 @@ Using these parameters, the following searches are possible:
 4. **Items created during the past 14 days**
 ```xml
 <created_on condition='ge'>@today(-14)</created_on>
-
+```
 # Installing the patch
 Installation is done by simply modifying a JavaScript file in the codetree. Depending on the version of Aras you are on, check out the appropriate branch and copy the file to the Innovator/Client/javascript directory.
 
