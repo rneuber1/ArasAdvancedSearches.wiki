@@ -1,4 +1,10 @@
-Aras Advanced search options provided by this patch:
+# Advanced Search options - relative date searches
+
+This patch makes it possible to use certain parameters in Aras searches which are computed at runtime. For example there is a parameter `@userid` which is replaced by the userid of the currently logged in user each time the search is executed. 
+
+This is extremely handy for saved searches which are shared with other people: If a search like `<created_by_id>@userid</created_by_id>` is shared and shown on the TOC, only one SavedSearch item exists in the database, but every user has a "Created by me" search available.
+
+Advanced search options provided by this patch:
 
 |Keyword|Description|Example|
 | ------------- |:-------------:| -----:|
