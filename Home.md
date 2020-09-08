@@ -13,7 +13,7 @@ Advanced search options provided by this patch:
 |`@bow`|Beginning of week: Last Monday, 00:00:00| 2020-08-07T00:00:00|
 |`@eow`|End of week: Next Monday, 00:00:00| 2020-08-14T00:00:00|
 |`@bom`|Beginning of month: First day of month, 00:00:00|2020-09-01T00:00:00|
-|`@eom`|End of month: First day of next month, 00:00:00|2020-100-1T00:00:00|
+|`@eom`|End of month: First day of next month, 00:00:00|2020-10-1T00:00:00|
 |`@boy`|Beginning of year: January 1st, 00:00:00|2020-01-01T00:00:00|
 |`@eoy`|End of year: January 1st of next year, 00:00:00| 2021-01-01T00:00:00|
 |`@userid`|ID of the user item of the currently logged in user| C94E11CC349C49B180BC99D1394500E7|
