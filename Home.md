@@ -15,6 +15,29 @@ Aras Advanced search options provided by this patch:
 |`@loginname`|login name of the currently logged in user| jdoe|
 |`@username`|keyed name of the user item of the currently logged in user|John Doe|
 
+The `offset` parameter allows to perform relative searches: `@today(-7)` returns the date 7 days ago.
+
+Using these parameters, the following searches are possible:
+
+1. **locked by myself** 
+```xml
+<locked_by_id>@userid</locked_by_id>
+```
+2. **Items created this month** 
+```xml
+<created_on condition='ge'>@bom</created_on>
+```
+3. **My tasks due this week** 
+```xml
+<and>
+  <responsible>@userid</responsible>
+  <due_date condition='lt'>@eow</due_date>
+</and>
+```
+4. **Items created during the past 14 days**
+```xml
+<created_on condition='ge'>@today(-14)</created_on>
+
 
 
 
